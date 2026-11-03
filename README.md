@@ -143,6 +143,18 @@ See [Core Architecture](#core-architecture) above and
 and layering discipline (raw fact / classification / analysis / AI
 interpretation / recommendation / human decision are always kept separate).
 
+## Screenshots
+
+Captured from the running app with the seeded demo business (synthetic data: 1,202 transactions, 673 invoices, 503 expenses and 5 injected anomalies), signed in as the owner.
+
+| Overview | Cash-flow forecast with backtest error |
+| :---: | :---: |
+| ![Overview](docs/screenshots/01-overview.png) | ![Forecast](docs/screenshots/03-forecast.png) |
+| **What-if simulator** | **Anomaly center** |
+| ![What-if](docs/screenshots/04-what-if.png) | ![Anomalies](docs/screenshots/05-anomalies.png) |
+| **Cash flow** | **Financial graph** |
+| ![Cash flow](docs/screenshots/02-cashflow.png) | ![Financial graph](docs/screenshots/06-financial-graph.png) |
+
 ## Tech Stack
 
 - **Framework**: Next.js 16 (App Router, Turbopack), React 19, TypeScript
