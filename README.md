@@ -1,5 +1,7 @@
 # TrustLedger
 
+[![CI](https://github.com/daanialmirza5/trustledger/actions/workflows/ci.yml/badge.svg)](https://github.com/daanialmirza5/trustledger/actions/workflows/ci.yml)
+
 ### Turn business activity into financial intelligence.
 
 TrustLedger is a working financial intelligence platform for small
